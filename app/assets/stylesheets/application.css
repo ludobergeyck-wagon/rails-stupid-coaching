@@ -13,3 +13,23 @@
  *= require_tree .
  *= require_self
  */
+
+h1 {
+   
+    width: 300px;
+    margin-top: 12px;
+    margin-left: 12px;
+    
+}
+h1:hover {
+    color: darkcyan;
+}
+
+div {
+    
+    width: 500px;
+    margin-left: 12px;
+}
+p {
+    margin-left: 8px;
+}
